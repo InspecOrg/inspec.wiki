@@ -31,3 +31,12 @@ Seguindo essas duas motivações, a primeira sendo a de contribuir para soluçã
 | o        |Inspec|
 | que   |divulga informações de convênios públicos de forma acessível e permite a fiscalização colaborativa e ostensiva dos convênios por parte dos cidadãos|
 | diferente de   | -x- |
+
+
+# Descrição dos envolvidos e dos Usuários
+
+# Ambiente do Usuário
+
+# Alternativas e Concorrência
+
+# Visão Geral
