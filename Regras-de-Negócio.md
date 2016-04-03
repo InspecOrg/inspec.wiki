@@ -1,12 +1,11 @@
 O escopo do documento limita-se a identificar, agrupar e descrever detalhadamente cada regra de negócio que o sistema InspecOrg deve seguir. As regras de negócio identificadas neste documento baseiam-se em levantamento das necessidades junto a equipe de desenvolvimento e observação do problema exposto pelo Ministério da Justiça.
 
-Este documento pode ser atualizado em caso de manutenções evolutivas ou corretivas que afetem as características do sistema.
 
 **Observações**
  - Novas regras devem ser adicionadas no final da lista.
  - As Regras de Negócio devem referenciar os casos de uso que a utilizam
  - Regras de Negócio excluídas devem ser indicadas com a palavra **EXCLUÍDO** ao final da regra.
- - Este documento poderá ser atualizado conforme necessidade e adequação a novos Requisitos e Casos de Uso
+ - **Este documento pode ser atualizado em caso de manutenções evolutivas ou corretivas que afetem as características do sistema.**
 
 
 |ID|Regra de Negócio|Descrição|Caso de Uso relacionado| 
