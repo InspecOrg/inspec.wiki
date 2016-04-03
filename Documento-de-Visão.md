@@ -42,7 +42,7 @@ A InspecOrg acredita que todos os convênios e contratos de repasse devem ser ac
 
 ## Resumo dos envolvidos
 
-O Inspec tem como incentivador o Ministério da Justiça, que através de um concurso de aplicativos, estimulou financeiramente o fomento da ideia de criação desse projeto, sendo os desenvolvedores o principal envolvido por transformar o anseio do Ministério da Justiça em um produto real, que deverá ser utilizado de forma ativa pelo  cidadão brasileiro, principal beneficiário deste projeto.
+O Inspec tem como incentivador o Ministério da Justiça que, através de um concurso de aplicativos, estimulou financeiramente o fomento da ideia de criação desse projeto, sendo os desenvolvedores o principal envolvido por transformar o anseio do Ministério da Justiça em um produto real, que deverá ser utilizado de forma ativa pelo  cidadão brasileiro, principal beneficiário deste projeto.
 
 |Nome|Descrição|Responsabilidades|
 |----|---------|-----------------|
@@ -59,6 +59,12 @@ O Inspec tem como incentivador o Ministério da Justiça, que através de um con
 |Fiscalizador|Órgão fiscalizador dos convênios e repasses públicos|Responder as solicitações do cidadão|Acompanhar satisfação do cidadão|Órgão fiscalizador|
 
 # Ambiente do Usuário
+
+O Inspec é um sistema multiplataforma disponível como aplicativo para Android, iOS e Windows Phone, além de ser disponibilizado como aplicação web, o que garante seu acesso através de qualquer navegador com suporte a HTML, CSS e JavaScript. Sendo assim o usuário tem a opção de instalar o aplicativo em seu SmartPhone ou acessá-lo diretamente de seu navegador, inclusive através de um computador desktop Linux, MacOS ou Windows.
+
+O acesso via aplicação web dependerá do acesso à internet do usuário, enquanto que o aplicativo para SmartPhone não necessitará obrigatoriamente de internet para ser utilizado, precisando dela apenas para a aplicação ser instalada e para atualização dos dados da aplicação.
+
+A utilização do GPS ou dados de geolocalização (no caso da aplicação web) é opcional mas recomendada para a utilização de determinadas funcionalidades da aplicação.
 
 # Alternativas e Concorrência
 
