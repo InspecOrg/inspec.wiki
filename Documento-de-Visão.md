@@ -68,4 +68,16 @@ A utilização do GPS ou dados de geolocalização (no caso da aplicação web) 
 
 # Alternativas e Concorrência
 
+##Sincov
+
+O Sincov (Sistema de Gestão de Convênios e Contratos de Repasse), mantido pelo Ministério Público, é o único concorrente conhecido. No entanto o incentivo do concurso do Ministério da Justiça terá como consequência o desenvolvimento de vários concorrentes até junho de 2016.
+
+O Sincov tem como principais funcionalidades disponíveis aos cidadãos:
+- Consulta detalhada de convênios
+- Consulta detalhada de propostas
+
+O Sincov não possui aplicativo para SmartPhones e não possui uma interface adaptada para dispositivos móveis, tendo foco em dispositivos com telas grandes.
+
+Embora o Sincov possua as informações completas sobre os convênios, ele não apresenta nenhuma funcionalidade que incentive sua utilização pelos cidadãos de forma continua e ativa.
+
 # Visão Geral
