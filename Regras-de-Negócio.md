@@ -14,7 +14,7 @@ Este documento pode ser atualizado em caso de manutenções evolutivas ou corret
 |RNG01|Abaixo-Assinado|Caso já exista um abaixo-assinado criado para determinada Inspeção não devem ser criados novos. No caso de usuários que desejarem criar novos abaixo-assinados devem ser alocados para listas já existentes|
 |RNG02|Notificações push|Devem ser limitadas as notificações sobre Inspeções que o usuário pode receber em seu dispositivo.|
 |RNG03|Endereço de Email|Emails devem ser verificados se o texto possui a estrutura mínima: **texto-pre@texto-pós.texto**|
-|RNG04|Número de Cpf|Cpfs Devem ser validados de acordo com
+|RNG04|Número de Cpf|Cpfs Devem ser validados de acordo com o algorítimo da Receita Federal
 |RNG05|Nome de Usuário| Não devem ser aceitos nomes de usuários que já existem| 
 
 
