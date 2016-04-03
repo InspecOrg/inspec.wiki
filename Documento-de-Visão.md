@@ -1,12 +1,12 @@
 # Introdução
 
-Motivado pelo Hackathon do Ministério da Justiça sobre participação no combate a corrupção, o Inspec vem com o objetivo de facilitar a fiscalização de contratos de convênios de uma região com base em participação popular. Essa ideia surge da premissa de que o cidadão que utiliza o Inspec é muito afetado por irregularidades e superfaturamentos de contratos, tendo em vista que esse dinheiro vem de seus impostos, e que por conta disso, irá ajudar na fiscalização, conjuntamente com os orgãos que já têm essa responsabilidade.
+Motivado pelo Hackathon do Ministério da Justiça sobre participação no combate a corrupção, o Inspec vem com o objetivo de facilitar a fiscalização de contratos de convênios de uma região com base em participação popular. Essa ideia surge da premissa de que o cidadão que utiliza o Inspec é muito afetado por irregularidades e superfaturamentos de contratos, tendo em vista que esse dinheiro vem de seus impostos, e que por conta disso, irá ajudar na fiscalização, conjuntamente com os órgãos que já têm essa responsabilidade.
 
 # Finalidade
 
 Esse documento tem a finalidade de expor a visão geral do Inspec. Iremos abordar os diversos aspectos que justificam o inicio e continuação do projeto.
 
-Esse documento tem a finalidade de expor a visão geral do Inspect, descrevendo os envolvidos no projeto, suas necessidades, e o que o Inspect propõe para satisfazer os interesses dos envolvidos. Assim, iremos abordar de forma objetiva os diversos aspectos que justificam o início e continuação do projeto.
+Esse documento tem a finalidade de expor a visão geral do Inspec, descrevendo os envolvidos no projeto, suas necessidades, e o que o Inspec propõe para satisfazer os interesses dos envolvidos. Assim, iremos abordar de forma objetiva os diversos aspectos que justificam o início e continuação do projeto.
 
 # Motivação
 
@@ -36,9 +36,27 @@ A InspecOrg acredita que todos os convênios e contratos de repasse devem ser ac
 | o        |Inspec|
 | que   |divulga informações de convênios públicos de forma acessível e permite a fiscalização colaborativa e ostensiva dos convênios por parte dos cidadãos|
 | diferente do   | Siconv que não permite o acompanhamento ativo e constante dos convênios pelos cidadãos e que dificulta a consulta dos convênios  |
-| nosso produto  | informa os convênios próximos à localização do usuário e os permite acompanhar e cobrare dos órgãos fiscalizadores explicações convênios irregulares, super-faturados ou mal administrados. |
+| nosso produto  | informa os convênios próximos à localização do usuário e os permite acompanhar e cobrar dos órgãos fiscalizadores explicações sobre convênios irregulares, super-faturados ou mal administrados. |
 
-# Descrição dos envolvidos e dos Usuários
+# Descrição dos Envolvidos e dos Usuários
+
+## Resumo dos envolvidos
+
+O Inspec tem como incentivador o Ministério da Justiça, que através de um concurso de aplicativos, estimulou financeiramente o fomento da ideia de criação desse projeto, sendo os desenvolvedores o principal envolvido por transformar o anseio do Ministério da Justiça em um produto real, que deverá ser utilizado de forma ativa pelo  cidadão brasileiro, principal beneficiário deste projeto.
+
+|Nome|Descrição|Responsabilidades|
+|----|---------|-----------------|
+|Cidadãos|Indivíduo com plenos direitos e deveres|Acompanhar a correta destinação e administração dos recursos do Estado|
+|Desenvolvedor|Detentor de conhecimentos técnicos de Engenharia de Software|Responsável por planejar e implementar a solução proposta e por disponibilizá-la ao publico em geral com todos os requisitos necessários para o bom funcionamento|
+|Ministério da Justiça|Órgão autônomo que trata das matérias relacionadas com a ordem jurídica, cidadania e garantias pessoais|Responsável por promover a participação social na fiscalização incentivando a execução deste projeto|
+|Órgão fiscalizador|Órgão governamental|Fiscalizar e exigir explicações sobre convênios e repasses públicos, bem como tomar as medidas legais decorrentes do processo de fiscalização|
+
+## Resumo dos usuários
+
+|Nome|Descrição|Responsabilidades|Envolvido|
+|----|---------|-----------------|---------|
+|Cidadão|Pessoa que utilizará a aplicação para acompanhamento dos convênios|Acompanhar convênios; Exigir explicações do órgão fiscalizador sobre determinado convênio|Cidadão|
+|Fiscalizador|Órgão fiscalizador dos convênios e repasses públicos|Responder as solicitações do cidadão|Acompanhar satisfação do cidadão|Órgão fiscalizador|
 
 # Ambiente do Usuário
 
