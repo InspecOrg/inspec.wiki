@@ -2,7 +2,7 @@ O projeto conta com sprints de uma semana e com marcos que definem apresentaçõ
 
 Ao final dos primeiros marcos novas interação serão introduzidas neste documento. 
 
-|ID|Pontuação|Período|Atividades|
+|Iteração|Pontuação|Período|Atividades|
 |:---:|:---:|:---:|:---|
 |Sprint 0| X pontos |21 de Março de 2016<br>-<br>27 de Março  de 2016|- Criar Organização<br>- Criar plano de interação<br>- Criar Documento de Visão
 |Sprint 1| X pontos |28 de Março de 2016<br>-<br>3 de Abril de 2016| - Escrever Modelo de Domínio<br>- Criar Especificação Suplementar<br>- Definir Regras de Negócio
