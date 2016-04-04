@@ -6,5 +6,5 @@
 |[[images/tools/git.png]]<p align="center">Git</p>|Sistema de controle de versão distribuído projetado para lidar desde pequenos a grandes projetos|
 |[[images/tools/github.png]]<p align="center">GitHub</p>|Serviço de Web Hosting Compartilhado para projetos que usam o controle de versionamento Git|
 |[[images/tools/zenhub.png]]<p align="center">Zenhub</p>|Ferramenta de gerenciamento de projetos integrada ao GitHub|
-|[[images/tools/code-climate.png]]<p align="center">Code climate</p>|Ferramenta de análise estática de código que verifica a sua qualidade em cada commit, branch e pull requests|
+|[[images/tools/code-climate.png]]<p align="center">Code Climate</p>|Ferramenta de análise estática de código que verifica a sua qualidade em cada commit, branch e pull requests|
 |[[images/tools/slack.png]]<p align="center">Slack</p>|Ferramenta de comunicação entre times com foco em produtividade, com suporte a múltiplos canais de comunicação e integração com várias ferramentas, incluindo GitHub|
