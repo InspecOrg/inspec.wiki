@@ -1,1 +1,3 @@
 # Inspec
+
+Motivado pelo Hackathon do Ministério da Justiça sobre participação no combate a corrupção, o Inspec vem com o objetivo de facilitar a fiscalização de contratos de convênios de uma região com base em participação popular. Essa ideia surge da premissa de que o cidadão que utiliza o Inspec é muito afetado por irregularidades e superfaturamentos de contratos, tendo em vista que esse dinheiro vem de seus impostos, e que por conta disso, irá ajudar na fiscalização, conjuntamente com os órgãos que já têm essa responsabilidade.
