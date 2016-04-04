@@ -4,8 +4,8 @@ Ao final dos primeiros marcos novas interação serão introduzidas neste docume
 
 |Id|Pontuação|Período|Atividades|
 |:---:|:---:|:---:|:---|
-|Sprint 0|6 pnts|21/03/16<br>-<br>27/03/16|- Criar wiki (1 pnt)<br>- Criar Organização (1 pnt)<br>-Criar plano de interação (2 pnts)<br>- Criar Documento de Visão (2 pnts)|
-|Sprint 1|6 pnts|28/03/16<br>-<br>03/04/16|- Escrever Modelo de Domínio (2 pnts)<br>- Criar Especificação Suplementar (2 pnts)<br>- Definir Regras de Negócio (2 pnts)|
-|**Primeira entrega - Desenho de Software**|**12 pts**|**04/04/2016**|
-|Sprint 2|11 pnts|04/04/16<br>-<br>10/04/16|- Criar protótipo interativo (3 pnts)<br>- Vídeo-explicação (2 pnts)<br>- Criar Diagrama de Casos de Uso (2 pnts)<br>- Documento de Arquitetura (4 pnts)|
-|**Entrega Ministério da Justiça**|**11 pontos**|**14/04/2016**|
+|Sprint 0|6|21/03/16<br>a<br>27/03/16| - Criar Wiki (1 pt)<br> - Criar Organização (1 pt)<br>- Criar Plano de interação (2 pts)<br>- Criar Documento de Visão (2 pts)|
+|Sprint 1|6|28/03/16<br>a<br>03/04/16|- Escrever Modelo de Domínio (2 pts)<br>- Criar Especificação Suplementar (2 pts)<br>- Definir Regras de Negócio (2 pts)|
+|**Primeira entrega - Desenho de Software**|**12**|**04/04/2016**|
+|Sprint 2|11|04/04/16<br>a<br>10/04/16|- Criar Protótipo Interativo (3 pts)<br>- Vídeo-explicação (2 pts)<br>- Criar Diagrama de Casos de Uso (2 pts)<br>- Documento de Arquitetura (4 pts)|
+|**Entrega Ministério da Justiça**|**11**|**14/04/2016**|
