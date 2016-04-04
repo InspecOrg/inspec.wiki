@@ -47,20 +47,22 @@ O Inspec tem como incentivador o Ministério da Justiça que, através de um con
 |Nome|Descrição|Responsabilidades|
 |----|---------|-----------------|
 |Cidadãos|Indivíduo com plenos direitos e deveres|Acompanhar a correta destinação e administração dos recursos do Estado|
-|Desenvolvedor|Detentor de conhecimentos técnicos de Engenharia de Software|Responsável por planejar e implementar a solução proposta e por disponibilizá-la ao publico em geral com todos os requisitos necessários para o bom funcionamento|
-|Ministério da Justiça|Órgão autônomo que trata das matérias relacionadas com a ordem jurídica, cidadania e garantias pessoais|Responsável por promover a participação social na fiscalização incentivando a execução deste projeto|
+|Desenvolvedor|Detentor de conhecimentos técnicos de Engenharia de Software|Planejar e implementar a solução proposta e por disponibilizá-la ao publico em geral com todos os requisitos necessários para o bom funcionamento|
+|Ministério da Justiça|Órgão autônomo que trata das matérias relacionadas com a ordem jurídica, cidadania e garantias pessoais|Promover a participação social na fiscalização incentivando a execução deste projeto|
 |Órgão fiscalizador|Órgão governamental|Fiscalizar e exigir explicações sobre convênios e repasses públicos, bem como tomar as medidas legais decorrentes do processo de fiscalização|
+|Político|Deputado distrital ou federal|Acolher as reclamações dos cidadãos e resolver as reclamações através de meios políticos|
 
 ## Resumo dos usuários
 
 |Nome|Descrição|Responsabilidades|Envolvido|
 |----|---------|-----------------|---------|
 |Cidadão|Pessoa que utilizará a aplicação para acompanhamento dos convênios|Acompanhar convênios; Exigir explicações do órgão fiscalizador sobre determinado convênio|Cidadão|
+|Representante|Deputado distrital ou federal|Receber solicitação de um grupo de cidadãos para realizar pressão política sobre determinado convênio a fim de satisfazer a demanda dos cidadãos|Político|
 |Fiscalizador|Órgão fiscalizador dos convênios e repasses públicos|Responder as solicitações do cidadão|Acompanhar satisfação do cidadão|Órgão fiscalizador|
 
 # Ambiente do Usuário
 
-O Inspec é um sistema multiplataforma disponível como aplicativo para Android, iOS e Windows Phone, além de ser disponibilizado como aplicação web, o que garante seu acesso através de qualquer navegador com suporte a HTML, CSS e JavaScript. Sendo assim o usuário tem a opção de instalar o aplicativo em seu SmartPhone ou acessá-lo diretamente de seu navegador, inclusive através de um computador desktop Linux, MacOS ou Windows.
+O Inspec é um sistema multiplataforma disponível como aplicativo para Android, iOS e Windows Phone, além de ser disponibilizado como aplicação web, o que garante seu acesso através de qualquer navegador com suporte a HTML, CSS e JavaScript. Sendo assim o usuário tem a opção de instalar o aplicativo em seu SmartPhone ou acessá-lo diretamente de seu navegador, inclusive através de um computador de mesa rodaando Linux, MacOS ou Windows.
 
 O acesso via aplicação web dependerá do acesso à internet do usuário, enquanto que o aplicativo para SmartPhone não necessitará obrigatoriamente de internet para ser utilizado, precisando dela apenas para a aplicação ser instalada e para atualização dos dados da aplicação.
 
@@ -81,3 +83,18 @@ O Sincov não possui aplicativo para SmartPhones e não possui uma interface ada
 Embora o Sincov possua as informações completas sobre os convênios, ele não apresenta nenhuma funcionalidade que incentive sua utilização pelos cidadãos de forma continua e ativa.
 
 # Visão Geral
+
+## Perspectiva do Produto
+
+O Inspec pretende levar a fiscalização de convênios públicos a um novo nível, criando um ambiente de interação e pressão social que visa contribuir para um uso mais consciente e controlado do dinheiro público. Para atingir esse objetivo o Inspet poderá ser acessado pelo usuário tanto de seu SmartPhone (através de aplicativo iOS, Android e Windows Phone) como pelo seu computador de mesa (através do aplicativo web) e notificará os usuários sobre convênios que estejam sendo realizados na proximidade e que possuem indícios de super-faturamento ou demora para a conclusão do projeto de convênio.
+
+Através de um perfil de interesse, o usuário poderá decidir quais convênios deseja acompanhar, e também haverá um mural rotativo com os convênios em andamento, incentivando o cidadão contribuinte à acompanhar o uso do dinheiro público. A partir do acompanhamento dos convênios por vários cidadãos, a aplicação também fornecerá a opção dos convênios serem questionados junto ao órgão fiscalizador e de ser reivindicado o apoio político para que determinado convênio seja revisto na esfera legislativa.
+
+Por meio dessa interação contínua entre população, governo e agentes fiscalizadores, o Inspec estabelece-se como uma importante ferramenta da democracia participativa.
+
+## Interfaces do Produto
+
+O Inspec possui dois componentes.
+
+- **[Servidor](https://github.com/InspecOrg/inspec-api)**: API RESTfull que será responsável pela obtenção dos [dados](https://portal.convenios.gov.br/informacoes-gerenciais/download-de-dados) disponíveis pelo Portal Convênios, tratamento do mesmo e disponibilização para os clientes. O Servidor também processará os dados requisitados pelos clientes e armazenará as informações necessárias em um banco de dados.
+- **[Cliente](https://github.com/InspecOrg/inspec)**: O cliente será os aplicativos para SmartPhone e também a aplicação web, sendo responsável interação humano-computador, exibindo os dados de forma estilizada e interativa. No caso dos aplicativos para SmartPhone, o cliente também será responsável pelas notificações periódicas ao usuário e comunicação com a API do Google Maps.
