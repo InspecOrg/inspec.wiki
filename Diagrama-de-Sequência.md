@@ -1,1 +1,1 @@
-[[images/seqDiagram.png]]
+[[images/artifacts/diagrama_seq.png]]
