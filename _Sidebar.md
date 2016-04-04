@@ -10,4 +10,6 @@
     * [[Especificação Suplementar]]
     * [[Regras de Negócio]]
 * **Documentos de Design**
+    * [[Diagrama de Sequência]]
+    * [[Diagrama de Classe]]
 * **Manuais**
