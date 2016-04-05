@@ -57,8 +57,7 @@ O Inspec tem como incentivador o Ministério da Justiça que, através de um con
 |Nome|Descrição|Responsabilidades|Envolvido|
 |----|---------|-----------------|---------|
 |Cidadão|Pessoa que utilizará a aplicação para acompanhamento dos convênios|Acompanhar convênios; Exigir explicações do órgão fiscalizador sobre determinado convênio|Cidadão|
-|Representante|Deputado distrital ou federal|Receber solicitação de um grupo de cidadãos para realizar pressão política sobre determinado convênio a fim de satisfazer a demanda dos cidadãos|Político|
-|Fiscalizador|Órgão fiscalizador dos convênios e repasses públicos|Responder as solicitações do cidadão|Acompanhar satisfação do cidadão|Órgão fiscalizador|
+|Agente público|Deputado ou órgão fiscalizador|Acompanhar satisfação do cidadão e responder as suas solicitações|Político e Órgão fiscalizador|
 
 # Ambiente do Usuário
 
