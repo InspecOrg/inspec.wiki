@@ -11,6 +11,5 @@
     * [[Regras de Negócio]]
 * **Documentos de Design**
     * [[Diagrama de Sequência]]
-    * [[Diagrama de Classe]]
     * [[Especificação de Casos de Uso]]
 * **Manuais**
