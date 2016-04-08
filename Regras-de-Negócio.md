@@ -15,6 +15,7 @@ O escopo do documento limita-se a identificar, agrupar e descrever detalhadament
 |RNG03|Endereço de Email|Emails devem ser verificados se o texto possui a estrutura mínima: **texto-pre@texto-pós.texto**|
 |RNG04|Número de Cpf|Cpfs Devem ser validados de acordo com o algorítimo da Receita Federal
 |RNG05|Nome de Usuário| Não devem ser aceitos nomes de usuários que já existem| 
+|RNG06|Informações dos usuários| Não devem ficar visíveis as informações de outros usuários na listagem do abaixo-assinado| 
 
 
 
