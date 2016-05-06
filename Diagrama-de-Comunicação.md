@@ -1,0 +1,1 @@
+<center>[[images/comunic.png]]</center>

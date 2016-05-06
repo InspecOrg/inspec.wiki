@@ -14,4 +14,5 @@
     * [[Diagrama de Sequência]]
     * [[Especificação de Casos de Uso]]
     * [[Contratos de Operações]]
+    * [[Diagrama de Comunicação]]
 * **Manuais**
