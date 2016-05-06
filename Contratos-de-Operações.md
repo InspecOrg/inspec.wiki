@@ -23,8 +23,21 @@ As operações especificadas neste diagrama ocorrem para com o Ator **Cidadão**
 
 ### Alterar Perfil
 
+|Operação   | alteraPerfil(nome: str, email: str, username: str, senha: password)|
+|------|------|
+|Referência Cruzada | Caso de Uso: Manter Usuário |
+|Pré-Condições | Ter efetivado uma conta de Usuário no sistema InspecOrg|
+|Pós-Condições | A instância de usuário associada ao perfil logado é alterada de acordo com o solicitado, respeitando a RN-08.|
+
 <center>[[images/artifacts/dia_seq_sis_alterar_usuario.png]]</center>
 
 ### Excluir Perfil
+
+|Operação   | login(email: str, senha: password)|
+|------|------|
+|Referência Cruzada | Caso de Uso: Realizar Login|
+|Pré-Condições | Ter efetivado uma conta de Usuário no sistema InspecOrg <br> Não estar com sessão ativa no sistema.
+|
+|Pós-Condições | As verificações de dados sobre o email e a senhas fornecidas são realizadas <br> O sistema verifica e o usuário está ativo <br> Sessão iniciada para o usuário fornecido|
 
 <center>[[images/artifacts/dia_seq_sis_manter_usuario.png]]</center>
