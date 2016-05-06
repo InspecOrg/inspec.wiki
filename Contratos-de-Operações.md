@@ -10,14 +10,14 @@ As operações especificadas neste diagrama ocorrem para com o Ator **Cidadão**
 
 <center>[[images/artifacts/dia_seq_sis_manter_usuario.png]]</center>
 
-## Realizar Cadastro
+### Realizar Cadastro
 
 <center>[[images/artifacts/dia_seq_sis_criar_usuario.png]]</center>
 
-## Alterar Perfil
+### Alterar Perfil
 
 <center>[[images/artifacts/dia_seq_sis_alterar_usuario.png]]</center>
 
-## Excluir Perfil
+### Excluir Perfil
 
 <center>[[images/artifacts/dia_seq_sis_manter_usuario.png]]</center>
