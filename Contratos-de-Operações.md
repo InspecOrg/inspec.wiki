@@ -12,7 +12,7 @@ As operações especificadas neste diagrama ocorrem para com o Ator **Cidadão**
 
 ### Realizar Cadastro
 
-|Operação   | criarNovoUsuario(nome: str, CPF: Integer, username: str, email: str, senha: password) <br> RN - XX (Referente a criação de usuários)|
+|Operação   | criarNovoUsuario(nome: str, CPF: Integer, username: str, email: str, senha: password) <br> RN - 07 (Referente a criação de usuários)|
 |------|------|
 |Referência Cruzada | Caso de Uso: Manter Usuário |
 |Pré-Condições | Não possui |
