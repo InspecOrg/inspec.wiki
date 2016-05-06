@@ -10,6 +10,7 @@
     * [[Especificação Suplementar]]
     * [[Regras de Negócio]]
 * **Documentos de Design**
+    * [[Diagrama de Classe]]
     * [[Diagrama de Sequência]]
     * [[Especificação de Casos de Uso]]
     * [[Contratos de Operações]]
