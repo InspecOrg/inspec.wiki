@@ -16,7 +16,7 @@ As operações especificadas neste diagrama ocorrem para com o Ator **Cidadão**
 |------|------|
 |Referência Cruzada | Caso de Uso: Manter Usuário |
 |Pré-Condições | Não possui |
-|Pós-Condições | Informações validadas de acordo com a RN-XX <br> Criada uma instância de Usuário <br> Nome, CPF, Username, Email e Senha são associados a instância do Usuário <br> Usuário salvo no Bando de Dados.|
+|Pós-Condições | Informações validadas de acordo com a RN-07 <br> Criada uma instância de Usuário <br> Nome, CPF, Username, Email e Senha são associados a instância do Usuário <br> Usuário salvo no Bando de Dados.|
 
 
 <center>[[images/artifacts/dia_seq_sis_criar_usuario.png]]</center>
