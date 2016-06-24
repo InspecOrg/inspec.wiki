@@ -1,1 +1,1 @@
-<center>[[images/class.png]]</center>
+<center>[[images/classfinal.png]]</center>
