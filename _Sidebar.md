@@ -15,4 +15,5 @@
     * [[Especificação de Casos de Uso]]
     * [[Contratos de Operações]]
     * [[Diagrama de Comunicação]]
+    * [[Documento de Arquitetura]]
 * **Manuais**
